@@ -149,15 +149,9 @@ python -m compileall -q src tests
 
 The tests focus on feature-contract validation, leakage-safe SMOTE behavior, live-path hardening, top-3 SHAP alert payloads, MongoDB traceability schema, ADWIN events, multiclass thresholds, and robustness report generation.
 
-## Result Summary
+## Evaluation and evidence
 
-The committed summaries document the following verified results:
-
-- Holdout binary detector: 99.26% ROC-AUC, 99.85% PR-AUC, 94.73% attack recall at threshold 0.5.
-- SMOTE five-fold cross-validation: 99.98% mean attack recall and 0.025% mean attack FNR.
-- Attack-subtype model: 14 Edge-IIoT attack classes, 88.52% macro recall, 89.82% weighted F1.
-- SHAP explainability: global importance plus exactly top-3 local contributors for alert records.
-- Live/demo verification: MongoDB prediction traceability, alert latency fields, anomaly overrides, ADWIN drift events, retraining request/result records, and dashboard views.
+The implementation supports separate holdout, cross-validation, PCAP replay and live-traffic evaluation. Compact experiment reports, model metadata, and dashboard demo artifacts are retained under `output/` and `models/` for reproducibility. This is a research prototype; live behavior should be evaluated separately from offline benchmarks.
 
 ## Notes
 
